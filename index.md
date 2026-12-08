@@ -36,6 +36,8 @@ At the same time, I remain deeply interested in **hallucination awareness**, **i
 
 <h3>Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning</h3>
 
+<p class="paper-authors"><strong>Yiteng Mao</strong>, Wendi Li, Sharon Li</p>
+
 <p class="paper-meta">Research Collaboration | Advisor: Prof. Sharon Li | <a href="https://arxiv.org/abs/2612.08430">arXiv:2612.08430</a></p>
 
 <div class="paper-grid">
@@ -64,6 +66,8 @@ At the same time, I remain deeply interested in **hallucination awareness**, **i
 <div class="featured-paper">
 
 <h3>RealMath-Eval: Benchmarking LLM Judges on Authentic Student Reasoning</h3>
+
+<p class="paper-authors"><strong>Yiteng Mao</strong>, Kenan Xu, Yijia Lyu, Wenhao Li, Jianlong Chen, Xiangfeng Wang</p>
 
 <p class="paper-meta">Independent Research | Advisor: Prof. Hongyuan Zha | <a href="https://arxiv.org/abs/2606.10254">arXiv:2606.10254</a></p>
 
