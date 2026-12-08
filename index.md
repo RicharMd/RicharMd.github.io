@@ -2,12 +2,31 @@
 layout: default
 ---
 
+<style>
+  .featured-paper h3 {
+    margin-bottom: 0.15rem;
+  }
+  .paper-authors {
+    margin: 0 0 0.35rem;
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: #8a8a8a;
+  }
+  .paper-authors a {
+    color: #8a8a8a;
+  }
+  .paper-authors strong {
+    font-weight: 650;
+    color: #6e6e6e;
+  }
+</style>
+
 <div class="hero">
   <div class="hero-text">
     <h1>Yiteng (Eton) Mao</h1>
     <p class="subtitle"><strong>Undergraduate @ UW-Madison CS</strong></p>
     <p class="tagline"><em>Methodology-Driven AI Researcher</em></p>
-    <p class="tagline">Currently collaborating with <strong>Prof. Sharon Li</strong></p>
+    <p class="tagline">Currently collaborating with <strong><a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a></strong></p>
     <div class="link-row">
       <a href="./assets/CV_Yiteng_Mao.pdf?v=20261113">CV (PDF)</a>
       <a href="mailto:mao85@wisc.edu">Email</a>
@@ -36,9 +55,9 @@ At the same time, I remain deeply interested in **hallucination awareness**, **i
 
 <h3>Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning</h3>
 
-<p class="paper-authors"><strong>Yiteng Mao</strong>, Wendi Li, Sharon Li</p>
+<p class="paper-authors"><strong>Yiteng Mao</strong>, Wendi Li, <a href="https://pages.cs.wisc.edu/~sharonli/">Sharon Li</a></p>
 
-<p class="paper-meta">Research Collaboration | Advisor: Prof. Sharon Li | <a href="https://arxiv.org/abs/2612.08430">arXiv:2612.08430</a></p>
+<p class="paper-meta">Research Collaboration | Advisor: <a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a> | <a href="https://arxiv.org/abs/2612.08430">arXiv:2612.08430</a></p>
 
 <div class="paper-grid">
   <div>
