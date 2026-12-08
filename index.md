@@ -7,6 +7,7 @@ layout: default
     <h1>Yiteng (Eton) Mao</h1>
     <p class="subtitle"><strong>Undergraduate @ UW-Madison CS</strong></p>
     <p class="tagline"><em>Methodology-Driven AI Researcher</em></p>
+    <p class="tagline">Currently collaborating with <strong>Prof. Sharon Li</strong></p>
     <div class="link-row">
       <a href="./assets/CV_Yiteng_Mao.pdf?v=20261113">CV (PDF)</a>
       <a href="mailto:mao85@wisc.edu">Email</a>
@@ -21,7 +22,7 @@ layout: default
 
 <div class="vision" markdown="1">
 
-I am interested in reliable learning signals for large language models, especially through **RLHF/RLVF**, **reward modeling**, and **Internalizing Consciousness in LLMs**.
+I am interested in reliable learning signals for large language models, currently focusing on **continual / lifelong learning**, **agentic RL**, **LLM RL**, and **RSI (recursive self-improvement)**.
 
 My recent work started from a question about **hallucination** and evaluation failure, and has gradually pushed me toward post-training as a practical entry point: how **RLHF/RLVF** pipelines handle real, high-variance human reasoning rather than only cleaner model-generated distributions.
 
@@ -30,6 +31,35 @@ At the same time, I remain deeply interested in **hallucination awareness**, **i
 </div>
 
 ## Ongoing Research
+
+<div class="featured-paper">
+
+<h3>Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning</h3>
+
+<p class="paper-meta">Research Collaboration | Advisor: Prof. Sharon Li | <a href="https://arxiv.org/abs/2612.08430">arXiv:2612.08430</a></p>
+
+<div class="paper-grid">
+  <div>
+    <div class="btn-row">
+      <a href="https://arxiv.org/abs/2612.08430">Paper</a>
+      <a href="https://github.com/RicharMd/TRSD">Code</a>
+    </div>
+    <ul class="paper-points">
+      <li><strong>The Problem</strong>: Self-Distillation Fine-Tuning (SDFT) uses a demonstration-conditioned on-policy teacher, but the teacher–student divergence remains heavily tailed and high-divergence samples drive forgetting under continual adaptation.</li>
+      <li><strong>The Method</strong>: <strong>TRSD</strong> builds a sample-wise trust-region-constrained teacher over the <em>f</em>-divergence family (forward KL, reverse KL, squared Hellinger), staying faithful to the SDFT teacher while limiting divergence from the current student.</li>
+      <li><strong>The Result</strong>: On tool use, science QA, and medical reasoning, TRSD improves instruction-following retention over matched SDFT, including under sequential adaptation and broad hyperparameter sweeps.</li>
+      <li><strong>Current Status</strong>: Preprint on <strong>arXiv</strong>.</li>
+    </ul>
+  </div>
+  <div class="paper-figure-wrap">
+    <a href="https://arxiv.org/abs/2612.08430">
+      <img class="paper-figure" src="./assets/trsd_overview.png" alt="TRSD overview figure">
+    </a>
+    <p class="paper-figure-caption">Figure 1. Overview of TRSD: from SDFT's heavy-tailed teacher divergence to trust-region constrained self-distillation for continual adaptation.</p>
+  </div>
+</div>
+
+</div>
 
 <div class="featured-paper">
 
@@ -121,4 +151,4 @@ At the same time, I remain deeply interested in **hallucination awareness**, **i
   <li><strong>The Chinese University of Hong Kong, Shenzhen</strong> (2023 - 2025)<br>B.Eng. in Computer Science</li>
 </ul>
 
-<div class="page-footer">Last updated: June 2026</div>
+<div class="page-footer">Last updated: December 2026</div>
