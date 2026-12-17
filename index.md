@@ -1,177 +1,83 @@
 ---
-layout: default
+layout: frame
+tab: about
 ---
-
-<style>
-  .featured-paper h3 {
-    margin-bottom: 0.15rem;
-  }
-  .paper-authors {
-    margin: 0 0 0.35rem;
-    font-size: 0.92rem;
-    line-height: 1.45;
-    color: #8a8a8a;
-  }
-  .paper-authors a {
-    color: #8a8a8a;
-  }
-  .paper-authors strong {
-    font-weight: 650;
-    color: #6e6e6e;
-  }
-</style>
-
-<div class="hero">
-  <div class="hero-text">
-    <h1>Yiteng (Eton) Mao</h1>
-    <p class="subtitle"><strong>Undergraduate @ UW-Madison CS</strong></p>
-    <p class="tagline"><em>Methodology-Driven AI Researcher</em></p>
-    <p class="tagline">Currently collaborating with <strong><a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a></strong></p>
-    <div class="link-row">
-      <a href="./assets/CV_Yiteng_Mao.pdf?v=20261113">CV (PDF)</a>
-      <a href="mailto:mao85@wisc.edu">Email</a>
-      <a href="https://github.com/RicharMd">GitHub</a>
-      <a href="https://scholar.google.com/citations?user=xqWzuW0AAAAJ&hl=en">Google Scholar</a>
+<div class="home">
+  <section class="intro" id="about" aria-labelledby="greeting">
+    <div class="bio">
+      <div class="hello">
+        <h1 id="greeting">Hi, I’m <span class="ink">Eton.<svg aria-hidden="true" viewBox="0 0 186 19" fill="none"><path d="M4 13Q76 0 181 7M35 15Q89 7 145 10" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg></span></h1>
+        <a class="tagline" href="#research-vision">Methodology-Driven AI Researcher <span aria-hidden="true">↓</span></a>
+      </div>
+      <p>I’m <strong>Yiteng Mao</strong>, a computer science undergraduate at the <a href="https://www.cs.wisc.edu/">University of Wisconsin–Madison</a>. I’m currently collaborating with <a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a>.</p>
+      <p>I’m interested in how models can learn new skills without forgetting old ones, and how agents can learn from what happens after they act.</p>
+      <div class="contact" aria-label="Contact and profiles">
+        <a href="./assets/CV_Yiteng_Mao.pdf?v=20261217"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8.5 13h7m-7 4h5"/></svg>CV</a>
+        <a href="mailto:mao85@wisc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+        <a href="https://github.com/RicharMd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.5c3.2-.4 6.5-1.6 6.5-6.5 0-1.4-.5-2.7-1.5-3.7.2-1 .1-2.2-.4-3.3-1.5.1-2.7.6-4 1.4a13 13 0 0 0-6.2 0A8.3 8.3 0 0 0 4.5 2a5.2 5.2 0 0 0-.3 3.4A5.4 5.4 0 0 0 3 9c0 4.9 3.2 6.1 6.5 6.5A3 3 0 0 0 9 18v4"/></svg>GitHub</a>
+        <a href="https://scholar.google.com/citations?user=xqWzuW0AAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg>Google Scholar</a>
+      </div>
     </div>
-  </div>
-  <img class="hero-avatar" src="./assets/profile.jpg?v=20261113" alt="Yiteng Mao">
-</div>
-
-## Research Vision
-
-<div class="vision" markdown="1">
-
-I am interested in reliable learning signals for large language models, currently focusing on **continual / lifelong learning**, **agentic RL**, **LLM RL**, and **RSI (recursive self-improvement)**.
-
-My recent work started from a question about **hallucination** and evaluation failure, and has gradually pushed me toward post-training as a practical entry point: how **RLHF/RLVF** pipelines handle real, high-variance human reasoning rather than only cleaner model-generated distributions.
-
-At the same time, I remain deeply interested in **hallucination awareness**, **internalized awareness**, and the deeper question of how models come to internalize reliable reasoning rather than merely imitate it.
-
-</div>
-
-## Ongoing Research
-
-<div class="featured-paper">
-
-<h3>Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning</h3>
-
-<p class="paper-authors"><strong>Yiteng Mao</strong>, Wendi Li, <a href="https://pages.cs.wisc.edu/~sharonli/">Sharon Li</a></p>
-
-<p class="paper-meta">Research Collaboration | Advisor: <a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a> | <a href="https://arxiv.org/abs/2612.08430">arXiv:2612.08430</a></p>
-
-<div class="paper-grid">
-  <div>
-    <div class="btn-row">
-      <a href="https://arxiv.org/abs/2612.08430">Paper</a>
-      <a href="https://github.com/RicharMd/TRSD">Code</a>
+    <div class="snapshot">
+      <svg class="rays" aria-hidden="true" viewBox="0 0 48 56"><path d="M2 32 21 5M12 39 41 25M15 48 35 51"/></svg>
+      <button class="polaroid" type="button" aria-label="Switch between two portraits of Yiteng" aria-pressed="false">
+        <span class="portrait">
+          <img src="./assets/profile.jpg?v=20261113" alt="Yiteng in a knit hat and glasses" fetchpriority="high">
+          <img src="./assets/59bf851f809eb18ee558901baed077e6.jpg" alt="Yiteng wearing sunglasses and making a face">
+        </span>
+        <span class="photo-note" aria-hidden="true"><span>me, usually</span><span>also me :)</span>
+          <svg viewBox="0 0 32 27"><path d="M3 8c7-11 24-6 24 5 0 9-12 13-18 8-6-5 3-12 9-6 4 4 0 8-3 10M21 6l6 8 4-8"/></svg>
+        </span>
+      </button>
     </div>
-    <ul class="paper-points">
-      <li><strong>The Problem</strong>: Self-Distillation Fine-Tuning (SDFT) uses a demonstration-conditioned on-policy teacher, but the teacher–student divergence remains heavily tailed and high-divergence samples drive forgetting under continual adaptation.</li>
-      <li><strong>The Method</strong>: <strong>TRSD</strong> builds a sample-wise trust-region-constrained teacher over the <em>f</em>-divergence family (forward KL, reverse KL, squared Hellinger), staying faithful to the SDFT teacher while limiting divergence from the current student.</li>
-      <li><strong>The Result</strong>: On tool use, science QA, and medical reasoning, TRSD improves instruction-following retention over matched SDFT, including under sequential adaptation and broad hyperparameter sweeps.</li>
-      <li><strong>Current Status</strong>: Preprint on <strong>arXiv</strong>.</li>
+  </section>
+  <section id="news" class="section" aria-labelledby="news-title">
+    <h2 class="section-title" id="news-title">News</h2>
+    <ul class="dispatches">
+      <li><time datetime="2026-12-17">Dec 2026</time><span>Our paper on <a href="./trsd.html">continual self-distillation</a> was accepted at <strong class="highlight">ICLR 2027</strong>!</span></li>
+      <li><time datetime="2026-06">Jun 2026</time><span>We released <a href="./realmath-eval.html">RealMath-Eval</a>, a benchmark for LLM judges built from real student work.</span></li>
     </ul>
-  </div>
-  <div class="paper-figure-wrap">
-    <a href="https://arxiv.org/abs/2612.08430">
-      <img class="paper-figure" src="./assets/trsd_overview.png" alt="TRSD overview figure">
-    </a>
-    <p class="paper-figure-caption">Figure 1. Overview of TRSD: from SDFT's heavy-tailed teacher divergence to trust-region constrained self-distillation for continual adaptation.</p>
-  </div>
-</div>
-
-</div>
-
-<div class="featured-paper">
-
-<h3>RealMath-Eval: Benchmarking LLM Judges on Authentic Student Reasoning</h3>
-
-<p class="paper-authors"><strong>Yiteng Mao</strong>, Kenan Xu, Yijia Lyu, Wenhao Li, Jianlong Chen, Xiangfeng Wang</p>
-
-<p class="paper-meta">Independent Research | Advisor: Prof. Hongyuan Zha | <a href="https://arxiv.org/abs/2606.10254">arXiv:2606.10254</a></p>
-
-<div class="paper-grid">
-  <div>
-    <div class="btn-row">
-      <a href="https://arxiv.org/abs/2606.10254">Paper</a>
-      <a href="https://github.com/RicharMd/RealMath-Eval">Code</a>
-      <a href="https://huggingface.co/datasets/RicharMd/RealMath-Eval">Data</a>
+  </section>
+  <section id="publications" class="section" aria-labelledby="publications-title">
+    <h2 class="section-title" id="publications-title">Publications</h2>
+    <div class="papers">
+      {% for paper in site.data.papers %}
+      <article class="paper">
+        <div class="paper-thumb"><img src="./assets/{{ paper.image }}" alt="" loading="lazy"></div>
+        <div class="paper-body">
+          <div class="paper-top">
+            <strong class="venue {{ paper.slug }}">{{ paper.venue }}</strong>
+            <div class="paper-links">{% include paper-links.html %}</div>
+          </div>
+          <h3><a class="paper-link" href="./{{ paper.slug }}.html">{{ paper.title }}<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></h3>
+          <p class="authors">{{ paper.authors }}</p>
+        </div>
+        <aside class="preview" hidden aria-label="{{ paper.short }} preview">
+          <div class="preview-copy">
+            <div class="preview-top"><strong>{{ paper.short }}</strong> <span>{{ paper.status }}</span></div>
+            {% for point in paper.points %}<p><b>{{ point.heading }}.</b> {{ point.preview | default: point.text }}</p>{% endfor %}
+          </div>
+          <figure><img loading="lazy" src="./assets/{{ paper.image }}" alt="{{ paper.alt }}"><figcaption>{{ paper.caption }}</figcaption></figure>
+        </aside>
+      </article>
+      {% endfor %}
     </div>
-    <ul class="paper-points">
-      <li><strong>The Problem</strong>: SOTA LLM Judges are much more reliable on synthetic model-generated reasoning than on authentic human reasoning, revealing an "Evaluation Gap" in how current evaluators handle real student errors.</li>
-      <li><strong>The Benchmark</strong>: Built <strong>RealMath-Eval</strong> from <strong>300+ authentic high-school math assessments</strong>, with <strong>224</strong> expert-annotated samples and fine-grained evaluation labels.</li>
-      <li><strong>The Insight</strong>: This project pushed me to think more seriously about whether human reasoning errors are effectively OOD for current judge and reward-model pipelines.</li>
-      <li><strong>Current Status</strong>: Submitted to <strong>COLM</strong>.</li>
+  </section>
+  <section id="research-vision" class="section vision" aria-labelledby="vision-heading">
+    <h2 class="section-title" id="vision-heading">Research Vision</h2>
+    <p>I am interested in reliable learning signals for large language models, currently focusing on <strong>continual / lifelong learning</strong>, <strong>agentic RL</strong>, <strong>LLM RL</strong>, and <strong>RSI (recursive self-improvement)</strong>.</p>
+    <p>My recent work started from a question about <strong>hallucination</strong> and evaluation failure, and has gradually pushed me toward post-training as a practical entry point: how <strong>RLHF/RLVF</strong> pipelines handle real, high-variance human reasoning rather than only cleaner model-generated distributions.</p>
+    <p>At the same time, I remain deeply interested in <strong>hallucination awareness</strong>, <strong>internalized awareness</strong>, and the deeper question of how models come to internalize reliable reasoning rather than merely imitate it.</p>
+    <details class="interests">
+      <summary>Lean4Eval · Formal Reasoning for LLM Evaluation</summary>
+      <p>As a research assistant advised by Prof. Hongyuan Zha, I explored how to use Lean 4 for formal reasoning in LLM evaluation. I built a unified evaluation workflow across multiple datasets. That work drew me to the boundary between symbolic rigor and empirical reliability.</p>
+    </details>
+  </section>
+  <section id="education" class="section" aria-labelledby="education-title">
+    <h2 class="section-title" id="education-title">Education</h2>
+    <ul class="schools">
+      <li><span><strong>University of Wisconsin–Madison</strong><br>B.S. in Computer Science</span><span>Spring 2026 – Present</span></li>
+      <li><span><strong>The Chinese University of Hong Kong, Shenzhen</strong><br>B.Eng. in Computer Science</span><span>2023 – 2025</span></li>
     </ul>
-  </div>
-  <div class="paper-figure-wrap">
-    <a href="https://arxiv.org/abs/2606.10254">
-      <img class="paper-figure" src="./assets/realmath_eval_overview.png" alt="RealMath-Eval overview figure">
-    </a>
-    <p class="paper-figure-caption">Figure 1. Overview of RealMath-Eval and the Evaluation Gap between authentic student reasoning and synthetic LLM solutions.</p>
-  </div>
+  </section>
 </div>
-
-</div>
-
-<div class="project-block">
-
-<h3>Lean4Eval: Formal Reasoning for LLM Evaluation</h3>
-
-<p class="project-meta">Research Assistant | Advisor: Prof. Hongyuan Zha</p>
-
-<ul class="compact-list">
-  <li>Explored the role of <strong>Lean4-style formal reasoning</strong> in LLM evaluation pipelines.</li>
-  <li>Built unified evaluation workflows across multiple datasets and used the project to develop a stronger interest in the boundary between symbolic rigor and empirical reliability.</li>
-</ul>
-
-</div>
-
-## Selected Projects
-
-<div class="project-block">
-
-<h3><a href="https://github.com/RicharMd/Algo-Trading-RL-Transformer">Algorithmic Trading Agent: RL &amp; Transformer Integration</a></h3>
-
-<p class="project-meta">Kaggle Competition |</p>
-
-<ul class="compact-list">
-  <li><strong>SFT-GRPO Pipeline</strong>: Finetuned <strong>N-HiTS</strong> (MLP) for signal generation, followed by <strong>GRPO</strong> for portfolio allocation.</li>
-  <li><strong>"Rotten Apple" Mechanism</strong>: Implemented rolling OOS signal generation to prevent look-ahead bias in RL training.</li>
-</ul>
-
-</div>
-
-<div class="project-block">
-
-<h3><a href="https://github.com/RicharMd/High-Perf-Numerical-Image-Deblurring">High-Performance Numerical Image Deblurring</a></h3>
-
-<p class="project-meta">Individual Project | Advisor: Prof. Andre Milzarek</p>
-
-<ul class="compact-list">
-  <li><strong>HPC Optimization</strong>: Implemented JIT-compiled (Numba) <strong>Givens Rotation QR</strong>, outperforming LAPACK by <strong>6x</strong> on banded matrices.</li>
-  <li><strong>Math Foundation</strong>: Bridges the gap between Linear Algebra theory ($Ax=b$) and high-performance computing.</li>
-</ul>
-
-</div>
-
-<div class="project-block">
-
-<h3><a href="https://github.com/RicharMd/Smart-Cafeteria-System">Smart Cafeteria System (Full-Stack + AI)</a></h3>
-
-<p class="project-meta">Group Leader | Tech: Python, MySQL (4NF), LLM-Agent</p>
-
-<ul class="compact-list">
-  <li>Designed a 4NF-compliant database schema and integrated an <strong>LLM-based Query Agent</strong> for natural language SQL generation.</li>
-</ul>
-
-</div>
-
-## Education
-
-<ul class="edu-list">
-  <li><strong>University of Wisconsin-Madison</strong> (2026 Spring - Present)<br>B.S. in Computer Science</li>
-  <li><strong>The Chinese University of Hong Kong, Shenzhen</strong> (2023 - 2025)<br>B.Eng. in Computer Science</li>
-</ul>
-
-<div class="page-footer">Last updated: December 2026</div>

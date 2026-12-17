@@ -1,0 +1,79 @@
+---
+layout: frame
+title: Cinema
+tab: cinema
+description: A personal shelf of anime, Japanese TV and movies, from Nausicaä to Nightcrawler.
+---
+<div class="subpage cinema">
+  <div class="cinema-heading">
+    <div>
+      <h1>My cinema<span class="dot">.</span></h1>
+      <p class="subtitle">A shelf of things I’ve watched. I have a soft spot for <em>Nausicaä</em>.</p>
+    </div>
+    <svg class="ticket" viewBox="0 0 202 92" aria-hidden="true">
+      <path d="M4 5h194v30a11 11 0 0 0 0 22v30H4V57a11 11 0 0 0 0-22Z" fill="#f2d8bf"/>
+      <path d="M140 6v80" stroke-dasharray="3 4"/>
+      <path d="M19 17h108M19 74h108M151 17h32m-32 57h32"/>
+      <text x="26" y="51" fill="currentColor" stroke="none">ADMIT ONE</text>
+      <path fill="currentColor" d="m168 28 4 12 12 1-10 8 4 13-10-8-11 8 4-13-11-8 13-1Z"/>
+      <path d="M56 62h34M62 28h22"/>
+    </svg>
+  </div>
+  <div class="browse" hidden>
+    <div class="filters" role="group" aria-label="Filter the collection">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="anime" aria-pressed="false">Anime</button>
+      <button type="button" data-filter="movies" aria-pressed="false">Movies</button>
+      <button type="button" data-filter="drama" aria-pressed="false">J-drama</button>
+    </div>
+    <label class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></svg>
+      <input type="search" autocomplete="off" aria-label="Search by title, name or year" placeholder="Title, name or year">
+    </label>
+    <span class="visually-hidden" id="results" role="status"></span>
+  </div>
+  {% for group in site.data.screen %}
+  <section class="shelf shelf-{{ group.key }}" data-terms="{{ group.terms | escape }}" aria-labelledby="shelf-{{ group.key }}">
+    <h2 id="shelf-{{ group.key }}">{{ group.title | escape }}<span class="quantity">{{ group.items | size }}</span></h2>
+    <ul class="covers">
+      {% for item in group.items %}
+      <li>
+        <a class="film" href="{{ item.source | escape }}" data-category="{{ item.category }}"
+           data-original="{{ item.original | escape }}" data-terms="{{ item.terms | escape }}"
+           data-credit="{{ item.label | escape }}" data-cover="{{ item.cover | escape }}">
+          <span class="jacket">
+            <img src="./assets/posters/{{ item.file }}" alt="" width="300" height="438" loading="lazy" decoding="async">
+            {% if item.part %}<span class="part">Part {{ item.part }}</span>{% endif %}
+          </span>
+          <span class="film-name">{{ item.name | escape }}</span>
+          <span class="film-year">{{ item.year }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  <div class="empty" hidden>
+    <p>No matches on this shelf.</p>
+    <button type="button">Show everything</button>
+  </div>
+  <dialog aria-labelledby="feature-title" class="feature">
+    <div class="feature-content">
+      <button type="button" class="dismiss" aria-label="Close" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+      </button>
+      <img class="feature-art" alt="">
+      <div class="feature-copy">
+        <p class="kicker"></p>
+        <h2 id="feature-title"></h2>
+        <p class="original"></p>
+        <p class="feature-links"><a class="listing" href="#">Details</a><a class="art-link" href="#">Cover source ↗</a><a class="series-art" href="./assets/posters/jojo.jpg" hidden>Season 1 poster</a></p>
+        <div class="slide-controls">
+          <button type="button" class="prev" aria-label="Previous title">←</button>
+          <span role="status"></span>
+          <button type="button" class="next" aria-label="Next title">→</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+</div>

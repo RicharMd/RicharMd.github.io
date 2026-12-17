@@ -1,0 +1,62 @@
+---
+layout: frame
+title: Selected Projects
+tab: projects
+description: Coding projects in reinforcement learning, numerical computing, and databases.
+---
+<div class="subpage project-page">
+  <h1>Selected projects<span class="dot">.</span></h1>
+  <p class="subtitle">A few things I’ve built, from trading signals to cafeteria menus.</p>
+  <div class="projects">
+    <article class="project">
+      <div class="sketch chart">
+        <svg viewBox="0 0 180 126" aria-hidden="true">
+          <path d="M23 19v85h139M37 104v4m21-4v4m21-4v4m21-4v4m21-4v4m21-4v4M20 84h3m-3-22h3m-3-22h3"/>
+          <path d="M32 78 51 66l17 8 21-34 21 16 14-8 27 23" stroke="#bd6446" stroke-width="2.5" stroke-dasharray="4 6"/>
+          <path d="M33 88 55 75l14 8 23-24 19 9 18-32 10 5 18-23m-14 2 14-2-1 14" stroke-width="3.4"/>
+          <path d="M33 92h122" opacity=".28"/><g stroke-width="2.5" fill="#fbf9ee"><circle cx="55" cy="75" r="4"/><circle cx="92" cy="59" r="4"/><circle cx="129" cy="36" r="4"/></g>
+        </svg>
+      </div>
+      <div>
+        <p class="kicker">Kaggle competition</p>
+        <h2><a href="https://github.com/RicharMd/Algo-Trading-RL-Transformer">Algorithmic Trading Agent: RL &amp; Transformer Integration <span>↗</span></a></h2>
+        <p>I used supervised fine-tuning (SFT) to train N-HiTS, an MLP, to generate trading signals. I then trained a portfolio allocation policy with GRPO. To prevent look-ahead bias in RL training, I implemented the “Rotten Apple” mechanism, which generates out-of-sample signals on a rolling basis.</p>
+        <small>Time series &nbsp;·&nbsp; SFT–GRPO &nbsp;·&nbsp; Reinforcement learning</small>
+      </div>
+    </article>
+    <article class="project">
+      <div class="sketch focus">
+        <svg viewBox="0 0 180 126" aria-hidden="true">
+          <defs><filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
+            <g id="land"><circle cx="47" cy="48" r="9" fill="#da8d58"/><path d="m20 79 17-18 10 10 13-22 14 25v15H20z" fill="#a1b595"/>
+            <path d="m49 67 9 10M19 30h56v60H19z"/></g>
+          </defs>
+          <use href="#land" filter="url(#soft)"/><use href="#land" x="86"/>
+          <path d="M81 60h17m-6-5 6 5-6 5M112 21l-13 1 1 13m54 64h13V86" stroke-width="2.5"/>
+        </svg>
+      </div>
+      <div>
+        <p class="kicker">Individual project · Advised by Prof. Andre Milzarek</p>
+        <h2><a href="https://github.com/RicharMd/High-Perf-Numerical-Image-Deblurring">High-Performance Numerical Image Deblurring <span>↗</span></a></h2>
+        <p>I explored how to solve <var>Ax</var> = <var>b</var> efficiently for image deblurring. I implemented QR factorization with Givens rotations and used Numba to JIT-compile it. On the banded matrices I benchmarked, my QR implementation ran six times as fast as LAPACK.</p>
+        <small>Numerical linear algebra &nbsp;·&nbsp; Python &nbsp;·&nbsp; Numba</small>
+      </div>
+    </article>
+    <article class="project">
+      <div class="sketch meal">
+        <svg viewBox="0 0 180 126" aria-hidden="true">
+          <path d="M42 65c-3-14 19-26 29-16 9-19 39-13 42 0 14-7 29 4 26 20" fill="#fffdf4"/>
+          <path d="m96 53 43-36m-33 39 45-27M52 54l4 3m13-3h4m9-7 2 3m40 4 4 4"/>
+          <path d="M34 62q55 10 111-1-8 35-44 39v6H75v-6Q42 95 34 62z" fill="#e9ac83"/>
+          <path d="M42 75q52 10 95-1M77 100h23M53 109h77M65 33q-9-5-3-13t-2-12M80 28q-6-3 0-11" stroke-width="2.6"/>
+        </svg>
+      </div>
+      <div>
+        <p class="kicker">Group leader</p>
+        <h2><a href="https://github.com/RicharMd/Smart-Cafeteria-System">Smart Cafeteria System (Full-Stack + AI) <span>↗</span></a></h2>
+        <p>I designed a MySQL database schema in fourth normal form (4NF) and integrated an LLM-based query agent that translates natural language into SQL.</p>
+        <small>Python &nbsp;·&nbsp; MySQL &nbsp;·&nbsp; LLM agents</small>
+      </div>
+    </article>
+  </div>
+</div>

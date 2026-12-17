@@ -1,0 +1,60 @@
+- slug: trsd
+  short: TRSD
+  title: Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning
+  authors: '<strong>Yiteng Mao</strong>, Wendi Li, <a href="https://pages.cs.wisc.edu/~sharonli/">Sharon Li</a>'
+  venue: ICLR 2027
+  status: Accepted at ICLR 2027
+  role: Research collaboration
+  advisor: '<a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a>'
+  arxiv: '2612.08430'
+  code: https://github.com/RicharMd/TRSD
+  image: trsd_overview.png
+  alt: A demonstration-conditioned teacher, its divergence from the student, and the trust-region constraint used by TRSD.
+  caption: From the heavy tail of teacher–student divergence in SDFT to a trust-region objective for the teacher distribution.
+  points:
+    - heading: The problem
+      preview: Teacher–student divergence in SDFT has a heavy tail. A few high-divergence examples contribute disproportionately to forgetting.
+      text: Self-Distillation Fine-Tuning (SDFT) uses a demonstration-conditioned version of the model as an on-policy teacher. Teacher–student divergence is small on average but has a heavy tail. Our down-weighting experiment shows that high-divergence examples contribute disproportionately to forgetting during continual adaptation.
+    - heading: The method
+      preview: We derive the TRSD teacher as the distribution closest to the SDFT teacher within an <em>f</em>-divergence <strong>trust region</strong> around the current student.
+      text: How much of the demonstration-conditioned teacher can we preserve while controlling divergence from the current student? In Trust-Region Constrained Self-Distillation Fine-Tuning (TRSD), we optimize the teacher distribution itself. We minimize its <em>f</em>-divergence to the SDFT teacher <var>q</var><sub>0</sub> subject to a <strong>trust-region constraint</strong> around the current student <var>p</var>.
+      objective: >-
+        <math aria-label="q star minimizes the f-divergence from q to the SDFT teacher q zero">
+          <msubsup><mi>q</mi><mi>f</mi><mo>⋆</mo></msubsup><mo>=</mo>
+          <munder><mrow><mi>arg</mi><mspace width="0.16em"></mspace><mi>min</mi></mrow><mi>q</mi></munder><mspace width="0.28em"></mspace>
+          <msub><mi>D</mi><mi>f</mi></msub><mo>(</mo><mi>q</mi><mo>∥</mo><msub><mi>q</mi><mn>0</mn></msub><mo>)</mo>
+        </math>
+        <math aria-label="subject to the f-divergence from q to the student p being at most C">
+          <mtext>subject to</mtext><mspace width="0.45em"></mspace>
+          <msub><mi>D</mi><mi>f</mi></msub><mo>(</mo><mi>q</mi><mo>∥</mo><mi>p</mi><mo>)</mo><mo>≤</mo><mi>C</mi>
+        </math>
+      discussion:
+        - Solving this problem gives a different teacher for each divergence. Forward KL yields a normalized weighted geometric mean, reverse KL a weighted arithmetic mean, and squared Hellinger a normalized interpolation in square-root probability space. In each case, the solution retains the largest teacher weight allowed by the budget <var>C</var>.
+        - During training, we approximate this weight for each example using local curvature and a batch-relative budget. This requires no extra model forward pass beyond SDFT.
+    - heading: The result
+      preview: Across three domains, TRSD preserves instruction following better than matched SDFT while generally maintaining task accuracy.
+      text: Across tool use, scientific question answering, and medical reasoning, TRSD preserves instruction following better than SDFT under the same divergence while generally maintaining task accuracy. The gains persist under sequential adaptation and across broad hyperparameter sweeps.
+- slug: realmath-eval
+  short: RealMath-Eval
+  title: 'RealMath-Eval: Benchmarking LLM Judges on Authentic Student Reasoning'
+  authors: '<strong>Yiteng Mao</strong>, Kenan Xu, Yijia Lyu, Wenhao Li, Jianlong Chen, Xiangfeng Wang'
+  venue: Preprint
+  status: Submitted to COLM
+  role: Independent research
+  advisor: Prof. Hongyuan Zha
+  arxiv: '2606.10254'
+  code: https://github.com/RicharMd/RealMath-Eval
+  data: https://huggingface.co/datasets/RicharMd/RealMath-Eval
+  image: realmath_eval_overview.png
+  alt: RealMath-Eval compares how LLM judges evaluate real student work and synthetic solutions.
+  caption: The evaluation gap between authentic student reasoning and model-generated solutions.
+  points:
+    - heading: The problem
+      preview: Leading LLM judges evaluate synthetic solutions more reliably than authentic student work.
+      text: We found a substantial evaluation gap. Leading LLM judges are much more reliable when assessing model-generated solutions than when assessing authentic student reasoning.
+    - heading: The benchmark
+      preview: RealMath-Eval draws on 300+ high-school math assessments and includes 224 expert-annotated samples.
+      text: We built RealMath-Eval from 300+ authentic high-school math assessments. It includes 224 expert-annotated samples with fine-grained evaluation labels.
+    - heading: The question it left me with
+      preview: Could human reasoning errors be out of distribution for today’s judges and reward models?
+      text: This project led me to ask whether the errors people make when reasoning are effectively out of distribution for current LLM judges and reward models.

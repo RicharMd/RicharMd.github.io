@@ -1,0 +1,21 @@
+{% assign paper = site.data.papers | where: "slug", page.paper | first %}
+<article class="reading">
+  <a class="back-link" href="./index.html#publications">← All publications</a>
+  <div class="status-line"><strong class="venue {{ paper.slug }}">{{ paper.status }}</strong><span>arXiv {{ paper.arxiv }}</span></div>
+  <h1>{{ paper.title }}</h1>
+  <p class="authors">{{ paper.authors }}</p>
+  <p class="advice">{{ paper.role }} · Advised by {{ paper.advisor }}</p>
+  <div class="paper-links">{% include paper-links.html %}</div>
+  <figure>
+    <a href="./assets/{{ paper.image }}" aria-label="Open full-size overview figure"><img src="./assets/{{ paper.image }}" alt="{{ paper.alt }}"></a>
+    <figcaption>{{ paper.caption }}</figcaption>
+  </figure>
+  <div class="reading-body">
+    {% for point in paper.points %}
+      <h2>{{ point.heading }}</h2>
+      <p>{{ point.text }}</p>
+      {% if point.objective %}<div class="objective">{{ point.objective }}</div>{% endif %}
+      {% for paragraph in point.discussion %}<p>{{ paragraph }}</p>{% endfor %}
+    {% endfor %}
+  </div>
+</article>
