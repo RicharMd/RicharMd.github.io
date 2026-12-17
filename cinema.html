@@ -2,7 +2,7 @@
 layout: frame
 title: Cinema
 tab: cinema
-description: A personal shelf of anime, Japanese TV and movies, from Nausicaä to Nightcrawler.
+description: A personal shelf of anime, movies and TV series, from Nausicaä to Nightcrawler.
 ---
 <div class="subpage cinema">
   <div class="cinema-heading">
@@ -24,7 +24,7 @@ description: A personal shelf of anime, Japanese TV and movies, from Nausicaä t
       <button type="button" data-filter="all" aria-pressed="true">All</button>
       <button type="button" data-filter="anime" aria-pressed="false">Anime</button>
       <button type="button" data-filter="movies" aria-pressed="false">Movies</button>
-      <button type="button" data-filter="drama" aria-pressed="false">J-drama</button>
+      <button type="button" data-filter="tv" aria-pressed="false">TV</button>
     </div>
     <label class="search-box">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 6 6"/></svg>
@@ -40,10 +40,13 @@ description: A personal shelf of anime, Japanese TV and movies, from Nausicaä t
       <li>
         <a class="film" href="{{ item.source | escape }}" data-category="{{ item.category }}"
            data-original="{{ item.original | escape }}" data-terms="{{ item.terms | escape }}"
-           data-credit="{{ item.label | escape }}" data-cover="{{ item.cover | escape }}">
+           data-original-lang="{{ item.original_lang | escape }}"
+           data-credit="{{ item.label | escape }}{% if item.season %} · {{ item.season | escape }}{% endif %}"
+           data-cover="{{ item.cover | escape }}">
           <span class="jacket">
             <img src="./assets/posters/{{ item.file }}" alt="" width="300" height="438" loading="lazy" decoding="async">
             {% if item.part %}<span class="part">Part {{ item.part }}</span>{% endif %}
+            {% if item.season %}<span class="part">{{ item.season | escape }}</span>{% endif %}
           </span>
           <span class="film-name">{{ item.name | escape }}</span>
           <span class="film-year">{{ item.year }}</span>

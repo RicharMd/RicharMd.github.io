@@ -65,10 +65,10 @@
     dialog.querySelector(".kicker").textContent = film.dataset.credit + " · " + film.querySelector(".film-year").textContent;
     dialog.querySelector("h2").textContent = title;
     dialog.querySelector(".original").textContent = film.dataset.original;
-    dialog.querySelector(".original").lang = film.dataset.category === "movies" ? "zh" : "ja";
+    dialog.querySelector(".original").lang = film.dataset.originalLang || (film.dataset.category === "anime" ? "ja" : "zh");
     const source = dialog.querySelector(".listing");
     source.href = film.href;
-    const sites = {"www.imdb.com":"IMDb", "myanimelist.net":"MyAnimeList", "www.tbs.co.jp":"TBS", "jojo-portal.com":"JoJo Portal"};
+    const sites = {"www.imdb.com":"IMDb", "www.tvmaze.com":"TVmaze", "myanimelist.net":"MyAnimeList", "www.tbs.co.jp":"TBS", "jojo-portal.com":"JoJo Portal"};
     source.textContent = (sites[film.hostname] || "Details") + " ↗";
     dialog.querySelector(".art-link").href = film.dataset.cover;
     dialog.querySelector(".series-art").hidden = !film.matches(".shelf-jojo li:nth-child(-n+2) .film");

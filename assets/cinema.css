@@ -19,8 +19,9 @@
 .shelf h2 { margin-bottom: 20px; font-size: clamp(1.65rem, 3.5vw, 2rem); gap: 12px; }
 .quantity { font: 600 .86rem/1.5 "DM Sans", sans-serif; color: var(--clay); letter-spacing: .02em; }
 .shelf:not([hidden]) ~ .shelf { border-top: 1px solid var(--line); padding-top: 38px; }
-.covers { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); padding: 0; list-style: none; gap: 24px 20px; }
-.shelf-jojo .covers, .shelf-live .covers { grid-template-columns: repeat(7,minmax(0,1fr)); gap: 24px 17px; }
+.covers { display: grid; grid-template-columns: repeat(var(--columns,6),minmax(0,1fr)); padding: 0; list-style: none; gap: 24px var(--column-gap,20px); }
+.shelf-jojo, .shelf-tv { --columns: 7; --column-gap: 17px; }
+.shelf-movies { --columns: 5; }
 .film { display: block; color: var(--ink); text-decoration: none; }
 .jacket {
   position: relative; display: block; aspect-ratio: 1/1.46; border-radius: 5px; background: #e6e5db;
@@ -61,7 +62,7 @@ html:has(.feature[open]) { overflow: hidden; }
 .slide-controls { gap: 17px; margin-top: 30px; font-size: 1.25rem; }
 .slide-controls span { font-size: .88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 @media (max-width: 900px) {
-  .covers, .shelf-jojo .covers, .shelf-live .covers { gap: 20px 15px; grid-template-columns: repeat(4,minmax(0,1fr)); }
+  .covers { gap: 20px 15px; grid-template-columns: repeat(4,minmax(0,1fr)); }
   .ticket { width: 128px; flex-shrink: 0; }
 }
 @media (max-width: 740px) {
@@ -75,7 +76,7 @@ html:has(.feature[open]) { overflow: hidden; }
   .ticket { width: 94px; }
 }
 @media (max-width: 590px) {
-  .covers, .shelf-jojo .covers, .shelf-live .covers { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 17px 12px; }
+  .covers { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 17px 12px; }
   .ticket { position: absolute; right: 0; width: 76px; top: 5px; margin-right: 4px; }
   .cinema-heading { position: relative; }
   .cinema-heading h1 { font-size: clamp(2.15rem,10.1vw,2.9rem); }
@@ -95,5 +96,5 @@ html:has(.feature[open]) { overflow: hidden; }
 @media (max-width: 370px) {
   .filters button { padding-inline: 6px; }
   .filters span { display: none; }
-  .covers, .shelf-jojo .covers, .shelf-live .covers { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .covers { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
