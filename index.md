@@ -10,7 +10,7 @@ tab: about
         <a class="tagline" href="#research-vision">Methodology-Driven AI Researcher <span aria-hidden="true">↓</span></a>
       </div>
       <p>I’m <strong>Yiteng Mao</strong>, a computer science undergraduate at the <a href="https://www.cs.wisc.edu/">University of Wisconsin–Madison</a>. I’m currently collaborating with <a href="https://pages.cs.wisc.edu/~sharonli/">Prof. Sharon Li</a>.</p>
-      <p>I’m interested in how models can learn new skills without forgetting old ones, and how agents can learn from what happens after they act.</p>
+      <p>Which learning signals help language models internalize reliable reasoning and recognize their own hallucinations? My work on how models judge real human reasoning drew me to post-training. I’m especially interested in continual learning, reinforcement learning for LLMs and agents, and recursive self-improvement.</p>
       <div class="contact" aria-label="Contact and profiles">
         <a href="./assets/CV_Yiteng_Mao.pdf?v=20261217"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8.5 13h7m-7 4h5"/></svg>CV</a>
         <a href="mailto:mao85@wisc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
